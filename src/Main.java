@@ -2,14 +2,35 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        //CONSTRUCTOR VACIO
+        Animal a1 = new Animal();
+
+        a1.setNombre("LULU");
+        a1.setEspecie("MAMIFERO");
+        a1.setTamano(2.8);
+        a1.setGenero("FEMENINO");
+
+        System.out.println(a1.toString());
+        System.out.println(a1.calcularTamano(a1.getTamano()));
+
+
+        Animal a2 = new Animal("NICOLAS", "CARNIVORO", 1.8, "MASCULINO");
+        System.out.println(a2.toString());
+        System.out.println(a2.calcularTamano(a2.getTamano()));
+
+
+        Animal a3 = new Animal("SANTIAGO", "MASCULINO");
+        System.out.println(a3.toString());
+
+
+
+
+
+        System.out.println("LOS NOMBRES DE LOS ANIMALES SON: ");
+        System.out.println(a1.getNombre());
+        System.out.println(a2.getNombre());
+        System.out.println(a3.getNombre());
+
     }
 }
